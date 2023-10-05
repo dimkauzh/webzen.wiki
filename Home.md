@@ -17,4 +17,4 @@ go get https://github.com/dimkauzh/webzen
 ```
 
 ## About webzen
-Webzen is a Go Game Engine that targets WebAssembly, enabling you to build web applications with Go. It helps you build ui's in the web and render things easy and fast. This project leverages `syscall/js` to interact with the JavaScript runtime in the browser.
+Webzen is a Go Game Engine that targets WebAssembly, enabling you to build web applications with Go. It helps you build your games easy and fast. This project leverages `syscall/js` to interact with the JavaScript runtime in the browser.
