@@ -13,7 +13,7 @@ Change the example.com to your own package name or url (like Github).
 ### Getting the Go package
 Wenzen is an ordinary go package, so you can get it using this command:
 ```bash
-go get https://github.com/dimkauzh/webzen
+go get github.com/dimkauzh/webzen@latest
 ```
 
 ## About webzen
