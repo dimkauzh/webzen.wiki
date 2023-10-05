@@ -1,8 +1,10 @@
 # Api for the image module
 
 To get it run:
-```bash
-go get github.com/dimkauzh/webzen/src/webzen/image
+```go
+import (
+    "github.com/dimkauzh/webzen/src/webzen/image"
+)
 ```
 
 ## Functions
