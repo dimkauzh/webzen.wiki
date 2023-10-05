@@ -1,6 +1,6 @@
 # Api to main webzen module.
 To get it run:
-```bash
+```go
 import (
     "github.com/dimkauzh/webzen/src/webzen"
 )
