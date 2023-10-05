@@ -7,7 +7,7 @@ import (
 )
 ```
 
-# Functions
+## Functions
 ```go
 Print(args ...interface{})
 ```
