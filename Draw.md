@@ -1,8 +1,10 @@
 # Api to draw module
 
-To get it run:
-```bash
-go get github.com/dimkauzh/webzen/src/webzen/draw
+Import it like this:
+```go
+import (
+    "github.com/dimkauzh/webzen/src/webzen/draw"
+)
 ```
 
 ## Functions
