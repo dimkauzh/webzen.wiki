@@ -9,7 +9,14 @@ import (
 
 ## Structs
 ```go
-type Rect struct
+type Rect struct {
+  x float64
+  y float64
+  width float64
+  height float64
+  color [4]int
+
+}
 ```
 
 ## Functions
