@@ -9,4 +9,5 @@ import (
 ```go
 webzen.Init()
 wenzen.Update()
+webzen.SetFps(fps int)
 ```
