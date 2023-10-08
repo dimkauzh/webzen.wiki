@@ -7,5 +7,6 @@ import (
 ```
 ## Functions
 ```go
-webzen.Init() -> None
+webzen.Init()
+wenzen.Update()
 ```
