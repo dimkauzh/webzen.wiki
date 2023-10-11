@@ -9,5 +9,5 @@ import (
 
 ## Functions
 ```go
-Print(args ...interface{})
+func Print(args ...interface{})
 ```
