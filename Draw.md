@@ -10,9 +10,9 @@ import (
 ## Functions
 ```go
 
-draw.FillBackground(color [4]int)
-draw.DrawText(text string, size, x, y int)
-draw.DrawRect(width, height, x, y float64, color [4]int)
-draw.SetPixel(x, y float64, color [4]int)
+func FillBackground(color [4]int)
+func DrawText(text string, size, x, y int)
+func DrawRect(width, height, x, y float64, color [4]int)
+func SetPixel(x, y float64, color [4]int)
 
 ```
