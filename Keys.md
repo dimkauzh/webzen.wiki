@@ -9,7 +9,7 @@ import (
 ```
 ## Functions
 ```go
-KeyPressed(key string) -> bool
+func KeyPressed(key string) -> bool
 ```
 
 ## Keys
