@@ -20,7 +20,7 @@ type Image struct {
 
 ## Functions
 ```go
-LoadImage(imagePath string, width, height, x, y float64) -> Image
-(i *Image) Draw() 
-DrawImage(imagePath string, width, height, x, y float64)
+func LoadImage(imagePath string, width, height, x, y float64) -> Image
+func (i *Image) Draw() 
+func DrawImage(imagePath string, width, height, x, y float64)
 ```
