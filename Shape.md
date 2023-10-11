@@ -21,6 +21,6 @@ type Rect struct {
 
 ## Functions
 ```go
-NewRect(x, y, width, height float64, color [4]int) -> Rect
-(r *Rect) Draw()
+func NewRect(x, y, width, height float64, color [4]int) -> Rect
+func (r *Rect) Draw()
 ```
