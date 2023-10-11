@@ -24,7 +24,7 @@ type Entity struct {
 ## Functions
 
 ```go
-NewEntity(x int, y int, width int, height int) -> Entity 
-(e *Entity) SetImage(image image.Image)
-(e *Entity) SetRect(rect rect.Rect)
+func NewEntity(x int, y int, width int, height int) -> Entity 
+func (e *Entity) SetImage(image image.Image)
+func (e *Entity) SetRect(rect rect.Rect)
 ```
