@@ -11,7 +11,7 @@ import (
 ## Functions
 
 ```go
-webzen.Init()
-wenzen.Update()
-webzen.SetFps(fps int)
+func Init()
+func Update()
+func SetFps(fps int)
 ```
