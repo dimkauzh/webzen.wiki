@@ -7,7 +7,7 @@ import (
 )
 ```
 
-# Functions
+## Functions
 
 ```go
 func NewButton(text string, textSize int, x, y, width, height float64, clickCallback func())
