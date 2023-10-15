@@ -12,6 +12,9 @@ import (
 
 ```go
 func Init()
+func CustomInit(width, height int)
 func Update()
 func SetFps(fps int)
+func GetWidth() -> int
+func GetHeight() -> int
 ```
