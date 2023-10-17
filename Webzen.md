@@ -4,7 +4,7 @@ To get it run:
 
 ```go
 import (
-    "github.com/dimkauzh/webzen/src/webzen"
+    "github.com/dimkauzh/webzen"
 )
 ```
 
