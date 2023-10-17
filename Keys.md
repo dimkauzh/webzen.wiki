@@ -4,7 +4,7 @@ Import it like this:
 
 ```go
 import (
-    "github.com/dimkauzh/webzen/src/webzen/keys"
+    "github.com/dimkauzh/webzen/src/keys"
 )
 ```
 ## Functions
