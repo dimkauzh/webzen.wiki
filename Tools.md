@@ -3,7 +3,7 @@
 Import it like this:
 ```go
 import (
-    "github.com/dimkauzh/webzen/src/webzen/tools"
+    "github.com/dimkauzh/webzen/src/tools"
 )
 ```
 
